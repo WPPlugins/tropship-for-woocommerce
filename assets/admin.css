@@ -1,0 +1,25 @@
+/* TropShip for WooCommerce: the TropShip screen. */
+.tropship-wc .tropship-wc-panel { margin-top: 16px; max-width: 1100px; }
+.tropship-wc .notice.inline { margin: 10px 0; }
+.tropship-wc .tropship-wc-card { max-width: 720px; padding: 8px 20px 12px; }
+.tropship-wc .tropship-wc-syncing .spinner { float: none; margin: 0 8px 0 0; vertical-align: text-bottom; }
+.tropship-wc .tropship-wc-error { color: #b32d2e; }
+
+.tropship-wc-steps { list-style: none; margin: 0 0 20px; padding: 0; max-width: 760px; }
+.tropship-wc-steps li { display: flex; gap: 14px; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; margin: 0 0 10px; padding: 14px 16px; }
+.tropship-wc-steps li.done { border-left: 4px solid #00a32a; }
+.tropship-wc-steps .dot { flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: #dcdcde; color: #1d2327; font-weight: 600; line-height: 28px; text-align: center; }
+.tropship-wc-steps li.done .dot { background: #00a32a; color: #fff; }
+.tropship-wc-steps h3 { margin: 3px 0 6px; }
+.tropship-wc-steps .actions { margin: 10px 0 0; }
+.tropship-wc-steps form p { margin: 8px 0; }
+
+.tropship-wc-brands { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px 16px; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 14px 16px; margin: 10px 0 16px; max-height: 260px; overflow: auto; }
+.tropship-wc-brands .count { color: #646970; }
+.tropship-wc-filter { display: flex; gap: 8px; margin: 0 0 10px; flex-wrap: wrap; }
+.tropship-wc-table td { vertical-align: middle; }
+.tropship-wc-table td.thumb { width: 52px; }
+.tropship-wc-table td.thumb img { width: 44px; height: 44px; object-fit: contain; background: #fff; border: 1px solid #dcdcde; border-radius: 3px; display: block; }
+.tropship-wc-table tr.attention td:first-child { border-left: 4px solid #dba617; }
+.tropship-wc-pages { display: flex; gap: 10px; align-items: center; }
+.tropship-wc-settings h2 { margin-top: 24px; }
